@@ -1,0 +1,28 @@
+# Logs
+*.log
+check_log.txt
+
+# Debug artifacts generated at runtime
+debug_*.html
+debug_*.png
+debug_page_text.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude Code local config
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
